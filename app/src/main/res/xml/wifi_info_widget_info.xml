@@ -9,4 +9,6 @@
     android:resizeMode="horizontal|vertical"
     android:updatePeriodMillis="0"
     android:initialLayout="@layout/wifi_info_widget"
+    android:previewImage="@drawable/widget_preview"
+    android:previewLayout="@layout/wifi_info_widget_preview"
     android:widgetCategory="home_screen" />
